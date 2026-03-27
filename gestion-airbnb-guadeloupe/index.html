@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion Airbnb Guadeloupe | Conciergerie & Optimisation | Urban Oasis</title>
+    <meta name="description" content="Urban Oasis Conciergerie — expert en gestion Airbnb en Guadeloupe. Conciergerie Airbnb, optimisation des annonces et des revenus. Gestionnaire Airbnb de confiance. Devis gratuit.">
+    <meta name="keywords" content="gestion airbnb guadeloupe, conciergerie airbnb guadeloupe, gestionnaire airbnb guadeloupe, optimisation airbnb guadeloupe">
+    <link rel="canonical" href="https://urbanoasisconciergerie.fr/gestion-airbnb-guadeloupe/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        :root{--gold:#C9A843;--gold-light:#D4B85A;--black:#0a0a0a;--dark:#111111;--white:#ffffff;--gray:#cccccc;--muted:#777777}
+        html{scroll-behavior:smooth}
+        body{background:var(--black);color:var(--white);font-family:'Lato',sans-serif;line-height:1.8;font-size:16px}
+        header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 60px;display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,.97);border-bottom:1px solid rgba(201,168,67,.15)}
+        .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+        .logo-icon{width:42px;height:38px;flex-shrink:0}
+        .logo-text{color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;letter-spacing:3px;line-height:1.2}
+        .logo-text small{display:block;font-size:10px;font-weight:400;letter-spacing:4px;font-style:italic;opacity:.85}
+        nav{display:flex;align-items:center;gap:30px}
+        nav a{color:var(--white);text-decoration:none;font-size:13px;font-weight:300;letter-spacing:1.5px;transition:color .25s}
+        nav a:hover{color:var(--gold)}
+        .btn-cta{background:var(--gold)!important;color:#000!important;padding:11px 22px;border-radius:25px;font-weight:700!important;font-size:12px!important;letter-spacing:2px!important;transition:background .25s!important}
+        .btn-cta:hover{background:var(--gold-light)!important}
+        .page-hero{padding:160px 60px 90px;text-align:center;position:relative}
+        .page-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(201,168,67,.05) 0%,transparent 70%);pointer-events:none}
+        .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:3rem;color:var(--gold);letter-spacing:5px;text-transform:uppercase;font-weight:600;max-width:860px;margin:0 auto 16px;position:relative}
+        .hero-sub{font-size:14px;color:var(--muted);letter-spacing:2.5px;font-weight:300;position:relative}
+        .gold-bar{width:50px;height:2px;background:var(--gold);margin:20px auto 0}
+        .wrap{max-width:900px;margin:0 auto;padding:70px 40px}
+        .section-alt{background:var(--dark)}
+        h2{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.6rem;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;margin-bottom:26px}
+        h3{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.15rem;letter-spacing:1.5px;font-weight:600;margin-bottom:12px}
+        p{color:var(--gray);margin-bottom:18px;font-weight:300;font-size:15.5px}
+        ul{color:var(--gray);padding-left:20px;margin-bottom:18px}
+        li{margin-bottom:10px;font-weight:300;font-size:15.5px}
+        strong{color:var(--white);font-weight:700}
+        .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
+        .card{background:var(--dark);border:1px solid rgba(201,168,67,.18);padding:28px;border-radius:3px;transition:border-color .3s}
+        .card:hover{border-color:var(--gold)}
+        .highlight{background:rgba(201,168,67,.07);border-left:3px solid var(--gold);padding:20px 26px;margin:28px 0;border-radius:0 3px 3px 0}
+        .highlight p{color:var(--white);margin:0}
+        .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:36px 0}
+        .stat{text-align:center;padding:28px 16px;border:1px solid rgba(201,168,67,.15);border-radius:3px}
+        .stat-n{font-family:'Cormorant Garamond',serif;font-size:2.8rem;color:var(--gold);font-weight:600;line-height:1}
+        .stat-l{color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:6px}
+        .process{counter-reset:step;margin-top:32px}
+        .process-step{display:flex;gap:24px;margin-bottom:32px;align-items:flex-start}
+        .step-num{counter-increment:step;content:counter(step);min-width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);font-weight:600;flex-shrink:0}
+        .step-content h3{margin-bottom:8px}
+        .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+        .rev-card{background:var(--dark);border:1px solid rgba(201,168,67,.15);padding:24px;border-radius:3px}
+        .stars{color:var(--gold);font-size:15px;letter-spacing:3px;margin-bottom:12px}
+        .rev-text{font-style:italic;color:var(--gray);font-size:14px;line-height:1.7;margin-bottom:14px}
+        .rev-author{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+        .rev-loc{color:var(--muted);font-size:11px;font-weight:300;margin-top:3px;font-style:italic}
+        .form-wrap{max-width:680px;margin:0 auto;padding:70px 40px}
+        .form-wrap h2{text-align:center;margin-bottom:8px}
+        .form-sub{text-align:center;color:var(--muted);font-size:13px;letter-spacing:1.5px;margin-bottom:36px}
+        .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+        .fg{margin-bottom:18px}
+        label{display:block;color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:7px}
+        input,textarea,select{width:100%;background:#0e0e0e;border:1px solid rgba(201,168,67,.22);color:var(--white);padding:13px 16px;font-family:'Lato',sans-serif;font-size:14px;font-weight:300;border-radius:2px;outline:none;transition:border-color .25s;-webkit-appearance:none}
+        input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+        input::placeholder,textarea::placeholder{color:var(--muted);font-size:13px}
+        textarea{height:130px;resize:vertical}
+        .btn-send{width:100%;background:var(--gold);color:#000;border:none;padding:15px;font-family:'Lato',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;border-radius:2px;cursor:pointer;margin-top:8px;transition:background .25s}
+        .btn-send:hover{background:var(--gold-light)}
+        footer{background:#060606;border-top:1px solid rgba(201,168,67,.1);padding:50px 60px 26px}
+        .foot-in{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.04)}
+        .foot-brand .logo-text{font-size:19px}
+        .foot-brand p{color:var(--muted);font-size:13px;margin-top:12px;max-width:240px;font-weight:300}
+        .foot-col h4{color:var(--gold);font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:16px;font-family:'Lato',sans-serif}
+        .foot-col a{display:block;color:var(--muted);text-decoration:none;font-size:13px;margin-bottom:9px;font-weight:300;transition:color .2s}
+        .foot-col a:hover{color:var(--gold)}
+        .foot-bot{max-width:1100px;margin:22px auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+        .foot-copy{color:var(--muted);font-size:11px;letter-spacing:1px}
+        .foot-leg a{color:var(--muted);text-decoration:none;font-size:11px;letter-spacing:.5px;margin-left:20px;transition:color .2s}
+        .foot-leg a:hover{color:var(--gold)}
+        @media(max-width:900px){header{padding:16px 24px}nav{gap:14px}nav a{font-size:12px}.page-hero{padding:130px 24px 70px}.page-hero h1{font-size:2.2rem;letter-spacing:2px}.wrap{padding:50px 24px}.grid-2{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.process-step{flex-direction:column;gap:14px}.rev-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.form-wrap{padding:50px 24px}footer{padding:40px 24px 22px}.foot-in{flex-direction:column}.foot-bot{flex-direction:column;text-align:center}.foot-leg a{margin-left:10px}}
+        @media(max-width:600px){nav{display:none}.page-hero h1{font-size:1.8rem;letter-spacing:1.5px}}
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="https://urbanoasisconciergerie.fr/" class="logo">
+        <svg class="logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 26L22 7L41 26" stroke="#C9A843" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 22.5V38H36V22.5" stroke="#C9A843" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M17 38V28H27V38" stroke="#C9A843" stroke-width="1.6" stroke-linejoin="round"/>
+            <rect x="13" y="16" width="6" height="6" stroke="#C9A843" stroke-width="1.2"/>
+            <rect x="25" y="16" width="6" height="6" stroke="#C9A843" stroke-width="1.2"/>
+        </svg>
+        <div class="logo-text">URBAN OASIS<small>— Conciergerie —</small></div>
+    </a>
+    <nav>
+        <a href="https://urbanoasisconciergerie.fr/">Accueil</a>
+        <a href="https://urbanoasisconciergerie.fr/#services">Services</a>
+        <a href="https://urbanoasisconciergerie.fr/#partenaires">Partenaires</a>
+        <a href="https://urbanoasisconciergerie.fr/#contact">Contact</a>
+        <a href="https://urbanoasisconciergerie.fr/#reserver">Réserver</a>
+        <a href="https://urbanoasisconciergerie.fr/#contact" class="btn-cta">CONTACTEZ-NOUS</a>
+    </nav>
+</header>
+
+<div class="page-hero">
+    <h1>Gestion Airbnb Guadeloupe</h1>
+    <p class="hero-sub">Votre Gestionnaire Airbnb Expert en Guadeloupe · Optimisation &amp; Revenus Maximisés</p>
+    <div class="gold-bar"></div>
+</div>
+
+<section>
+    <div class="wrap">
+        <h2>Confiez la Gestion de Votre Airbnb en Guadeloupe</h2>
+        <p>La <strong>gestion d'un Airbnb en Guadeloupe</strong> demande du temps, de l'organisation et une connaissance approfondie du marché local. Entre la création et l'optimisation des annonces, la gestion des réservations, la communication avec les voyageurs, l'organisation des ménages et l'accueil sur place, les propriétaires qui gèrent seuls leur bien se retrouvent souvent débordés — surtout lorsqu'ils résident en dehors de l'archipel.</p>
+        <p>Urban Oasis Conciergerie est votre <strong>gestionnaire Airbnb de référence en Guadeloupe</strong>. Nous prenons en charge l'intégralité de votre activité de location courte durée sur Airbnb, Booking.com, Abritel et les autres plateformes, avec un objectif unique : <strong>maximiser vos revenus locatifs</strong> tout en vous offrant une tranquillité d'esprit totale. Notre équipe locale, disponible 7 jours sur 7, connaît parfaitement les spécificités du marché guadeloupéen et les attentes des voyageurs internationaux qui visitent l'archipel.</p>
+        <p>Que votre bien soit situé à Sainte-Anne, au Gosier, à Saint-François, à Baie-Mahault, à Pointe-à-Pitre ou dans toute autre commune de Guadeloupe, nos équipes locales interviennent rapidement et efficacement. Grâce à notre expertise en <strong>optimisation Airbnb en Guadeloupe</strong>, nos clients constatent en moyenne une augmentation de 40 % de leurs revenus locatifs dès les premiers mois de collaboration.</p>
+
+        <div class="highlight">
+            <p>La Guadeloupe accueille plus de <strong>600 000 touristes par an</strong>. En confiant votre Airbnb à Urban Oasis Conciergerie, vous captez pleinement ce marché avec une annonce optimisée, un accueil professionnel et une tarification dynamique performante.</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-n">+40%</div>
+                <div class="stat-l">Revenus locatifs moyens</div>
+            </div>
+            <div class="stat">
+                <div class="stat-n">4.9★</div>
+                <div class="stat-l">Note Airbnb moyenne</div>
+            </div>
+            <div class="stat">
+                <div class="stat-n">0</div>
+                <div class="stat-l">Souci pour le propriétaire</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-alt">
+    <div class="wrap">
+        <h2>Notre Processus de Gestion Airbnb en Guadeloupe</h2>
+        <p>Nous avons développé un processus en 5 étapes éprouvé pour maximiser les performances de votre bien sur Airbnb et les autres plateformes de location courte durée en Guadeloupe :</p>
+
+        <div class="process">
+            <div class="process-step">
+                <div class="step-num">1</div>
+                <div class="step-content">
+                    <h3>Audit &amp; Évaluation Gratuite de Votre Bien</h3>
+                    <p>Nous réalisons une évaluation complète et gratuite de votre bien à Guadeloupe : estimation du potentiel locatif, analyse de la concurrence locale, identification des points forts à mettre en valeur et des améliorations à apporter. Vous recevez un rapport détaillé avec nos recommandations sous 48 heures.</p>
+                </div>
+            </div>
+            <div class="process-step">
+                <div class="step-num">2</div>
+                <div class="step-content">
+                    <h3>Création &amp; Optimisation de Votre Annonce Airbnb</h3>
+                    <p>Notre équipe crée ou optimise votre annonce Airbnb avec des photos professionnelles mettant en valeur votre bien sous son meilleur jour, une description percutante en français et en anglais, et un titre optimisé pour le référencement Airbnb. Nous configurons également vos politiques de réservation, d'annulation et de règles maison.</p>
+                </div>
+            </div>
+            <div class="process-step">
+                <div class="step-num">3</div>
+                <div class="step-content">
+                    <h3>Mise en Place de la Tarification Dynamique</h3>
+                    <p>Nous configurons et pilotons en permanence la tarification dynamique de votre bien selon les fluctuations du marché guadeloupéen. Nos outils analysent en temps réel la concurrence, la demande locale et les événements pour ajuster vos prix et maximiser votre revenu par nuitée disponible, en haute comme en basse saison.</p>
+                </div>
+            </div>
+            <div class="process-step">
+                <div class="step-num">4</div>
+                <div class="step-content">
+                    <h3>Gestion Opérationnelle Complète</h3>
+                    <p>Prise en charge intégrale des opérations quotidiennes : réponse aux demandes et réservations dans les délais les plus courts (facteur clé du classement Airbnb), coordination des équipes de ménage, organisation des accueils, gestion des incidents et des urgences, suivi des avis voyageurs et réponses professionnelles aux commentaires négatifs.</p>
+                </div>
+            </div>
+            <div class="process-step">
+                <div class="step-num">5</div>
+                <div class="step-content">
+                    <h3>Reporting &amp; Optimisation Continue</h3>
+                    <p>Vous recevez chaque mois un rapport détaillé de l'activité de votre bien Airbnb en Guadeloupe : revenus générés, taux d'occupation, note moyenne, nombre de réservations, performances comparatives. Nous analysons ces données pour affiner continuellement notre stratégie et améliorer vos résultats mois après mois.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="wrap">
+        <h2>Tout ce que Comprend Notre Gestion Airbnb</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Annonce &amp; Référencement</h3>
+                <p>Création, optimisation et mise à jour continue de vos annonces sur Airbnb, Booking.com, Abritel, VRBO. Photos professionnelles, descriptions bilingues, tags optimisés pour apparaître en tête des résultats de recherche en Guadeloupe.</p>
+            </div>
+            <div class="card">
+                <h3>Communication Voyageurs</h3>
+                <p>Réponse rapide à toutes les demandes et messages des voyageurs, 7j/7. Messages pré-arrivée, informations pratiques, guide de la maison, recommandations locales personnalisées pour chaque commune de Guadeloupe.</p>
+            </div>
+            <div class="card">
+                <h3>Accueil &amp; Check-in</h3>
+                <p>Accueil physique de vos voyageurs sur place en Guadeloupe, remise des clés, visite guidée du logement et des équipements. Service disponible 7j/7, horaires flexibles pour s'adapter à tous les vols et aux horaires de croisière.</p>
+            </div>
+            <div class="card">
+                <h3>Ménage Professionnel</h3>
+                <p>Nettoyage approfondi entre chaque rotation avec nos équipes qualifiées. Fourniture et mise en place du linge de maison de qualité hôtelière, produits d'accueil sélectionnés, inspection complète avant chaque nouvelle arrivée.</p>
+            </div>
+            <div class="card">
+                <h3>Maintenance &amp; Urgences</h3>
+                <p>Astreinte 7j/7 pour gérer tout incident technique. Réseau d'artisans locaux en Guadeloupe disponibles rapidement. Suivi photographique des interventions et rapports transmis au propriétaire pour une transparence totale.</p>
+            </div>
+            <div class="card">
+                <h3>Gestion des Avis</h3>
+                <p>Stratégie proactive pour maximiser le nombre et la qualité des avis 5 étoiles. Réponse professionnelle à tous les commentaires, gestion des litiges voyageurs avec Airbnb, protection de votre réputation en ligne en Guadeloupe.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-alt">
+    <div class="wrap">
+        <h2>Avis de Nos Clients Airbnb en Guadeloupe</h2>
+        <div class="rev-grid">
+            <div class="rev-card">
+                <div class="stars">★★★★★</div>
+                <p class="rev-text">« Mes revenus Airbnb ont augmenté de 45 % dès le premier trimestre de gestion par Urban Oasis. La tarification dynamique et l'optimisation de mon annonce ont fait toute la différence. Je n'aurais jamais pu faire ça seul. »</p>
+                <div class="rev-author">Nicolas F.</div>
+                <div class="rev-loc">Propriétaire villa, Gosier, Guadeloupe</div>
+            </div>
+            <div class="rev-card">
+                <div class="stars">★★★★★</div>
+                <p class="rev-text">« Urban Oasis a créé mes annonces, géré toutes mes réservations et s'est occupé de tout en Guadeloupe pendant que je suis en métropole. Ma note est passée de 4,2 à 4,9 étoiles en 3 mois. Je suis bluffée. »</p>
+                <div class="rev-author">Amélie D.</div>
+                <div class="rev-loc">Propriétaire appartement, Sainte-Anne, Guadeloupe</div>
+            </div>
+            <div class="rev-card">
+                <div class="stars">★★★★★</div>
+                <p class="rev-text">« La gestion dynamique des tarifs est impressionnante. Urban Oasis a su capter les pics de demande pendant les escales de croisière et les vacances scolaires. Mon bien n'a jamais été aussi performant. »</p>
+                <div class="rev-author">Charles B.</div>
+                <div class="rev-loc">Propriétaire, Pointe-à-Pitre, Guadeloupe</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="form-wrap">
+        <h2>Confiez Votre Airbnb en Guadeloupe</h2>
+        <p class="form-sub">Estimation gratuite de votre potentiel Airbnb en Guadeloupe — Réponse sous 24h</p>
+        <form action="https://urbanoasisconciergerie.fr/#contact" method="post">
+            <div class="form-row">
+                <div class="fg">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+                <div class="fg">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="fg">
+                    <label for="tel">Téléphone</label>
+                    <input type="tel" id="tel" name="tel" placeholder="+590 690 00 00 00">
+                </div>
+                <div class="fg">
+                    <label for="commune">Commune du bien</label>
+                    <select id="commune" name="commune">
+                        <option value="Guadeloupe">Guadeloupe (à préciser)</option>
+                        <option>Le Gosier</option>
+                        <option>Sainte-Anne</option>
+                        <option>Saint-François</option>
+                        <option>Baie-Mahault</option>
+                        <option>Pointe-à-Pitre</option>
+                        <option>Autre commune</option>
+                    </select>
+                </div>
+            </div>
+            <div class="fg">
+                <label for="type">Type de bien</label>
+                <select id="type" name="type">
+                    <option value="">Sélectionnez le type de bien</option>
+                    <option>Villa avec piscine</option>
+                    <option>Appartement</option>
+                    <option>Case créole / Bungalow</option>
+                    <option>Studio</option>
+                    <option>Plusieurs biens</option>
+                </select>
+            </div>
+            <div class="fg">
+                <label for="message">Votre situation actuelle</label>
+                <textarea id="message" name="message" placeholder="Décrivez votre bien, vos revenus actuels sur Airbnb et vos objectifs de gestion en Guadeloupe…"></textarea>
+            </div>
+            <button type="submit" class="btn-send">Obtenir mon estimation gratuite</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="foot-in">
+        <div class="foot-brand">
+            <div class="logo-text">URBAN OASIS<small>— Conciergerie —</small></div>
+            <p>Votre partenaire de confiance pour la gestion Airbnb et la conciergerie en Guadeloupe.</p>
+        </div>
+        <div class="foot-col">
+            <h4>Nos Communes</h4>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-guadeloupe/">Guadeloupe</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-gosier/">Le Gosier</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-saint-francois/">Saint-François</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-sainte-anne/">Sainte-Anne</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-baie-mahault/">Baie-Mahault</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-pointe-a-pitre/">Pointe-à-Pitre</a>
+        </div>
+        <div class="foot-col">
+            <h4>Contact</h4>
+            <a href="mailto:contact@urbanoasisconciergerie.fr">contact@urbanoasisconciergerie.fr</a>
+            <a href="https://urbanoasisconciergerie.fr/#contact">Nous contacter</a>
+            <a href="https://urbanoasisconciergerie.fr/politique-de-confidentialite/">Mentions légales</a>
+        </div>
+    </div>
+    <div class="foot-bot">
+        <span class="foot-copy">© 2025 Urban Oasis Conciergerie — Guadeloupe</span>
+        <div class="foot-leg">
+            <a href="https://urbanoasisconciergerie.fr/politique-de-confidentialite/">Politique de confidentialité</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

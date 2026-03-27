@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conciergerie Guadeloupe | Gestion Locative & Location Courte Durée | Urban Oasis</title>
+    <meta name="description" content="Urban Oasis Conciergerie, votre expert en gestion locative en Guadeloupe. Conciergerie villa, location courte durée, gestion Airbnb dans tout l'archipel. Devis gratuit.">
+    <meta name="keywords" content="conciergerie guadeloupe, gestion locative guadeloupe, location courte durée guadeloupe, conciergerie villa guadeloupe, airbnb guadeloupe">
+    <link rel="canonical" href="https://urbanoasisconciergerie.fr/conciergerie-guadeloupe/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        :root{--gold:#C9A843;--gold-light:#D4B85A;--black:#0a0a0a;--dark:#111111;--white:#ffffff;--gray:#cccccc;--muted:#777777}
+        html{scroll-behavior:smooth}
+        body{background:var(--black);color:var(--white);font-family:'Lato',sans-serif;line-height:1.8;font-size:16px}
+        header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 60px;display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,.97);border-bottom:1px solid rgba(201,168,67,.15)}
+        .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+        .logo-icon{width:42px;height:38px;flex-shrink:0}
+        .logo-text{color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;letter-spacing:3px;line-height:1.2}
+        .logo-text small{display:block;font-size:10px;font-weight:400;letter-spacing:4px;font-style:italic;opacity:.85}
+        nav{display:flex;align-items:center;gap:30px}
+        nav a{color:var(--white);text-decoration:none;font-size:13px;font-weight:300;letter-spacing:1.5px;transition:color .25s}
+        nav a:hover{color:var(--gold)}
+        .btn-cta{background:var(--gold)!important;color:#000!important;padding:11px 22px;border-radius:25px;font-weight:700!important;font-size:12px!important;letter-spacing:2px!important;transition:background .25s!important}
+        .btn-cta:hover{background:var(--gold-light)!important}
+        .page-hero{padding:160px 60px 90px;text-align:center;position:relative}
+        .page-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(201,168,67,.05) 0%,transparent 70%);pointer-events:none}
+        .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:3rem;color:var(--gold);letter-spacing:5px;text-transform:uppercase;font-weight:600;max-width:860px;margin:0 auto 16px;position:relative}
+        .hero-sub{font-size:14px;color:var(--muted);letter-spacing:2.5px;font-weight:300;position:relative}
+        .gold-bar{width:50px;height:2px;background:var(--gold);margin:20px auto 0}
+        .wrap{max-width:900px;margin:0 auto;padding:70px 40px}
+        .wrap-sm{max-width:720px;margin:0 auto;padding:70px 40px}
+        .section-alt{background:var(--dark)}
+        h2{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.6rem;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;margin-bottom:26px}
+        h3{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.15rem;letter-spacing:1.5px;font-weight:600;margin-bottom:12px}
+        p{color:var(--gray);margin-bottom:18px;font-weight:300;font-size:15.5px}
+        ul{color:var(--gray);padding-left:20px;margin-bottom:18px}
+        li{margin-bottom:10px;font-weight:300;font-size:15.5px}
+        strong{color:var(--white);font-weight:700}
+        .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:32px}
+        .card{background:var(--dark);border:1px solid rgba(201,168,67,.18);padding:28px;border-radius:3px;transition:border-color .3s}
+        .card:hover{border-color:var(--gold)}
+        .highlight{background:rgba(201,168,67,.07);border-left:3px solid var(--gold);padding:20px 26px;margin:28px 0;border-radius:0 3px 3px 0}
+        .highlight p{color:var(--white);margin:0}
+        .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:36px 0}
+        .stat{text-align:center;padding:28px 16px;border:1px solid rgba(201,168,67,.15);border-radius:3px}
+        .stat-n{font-family:'Cormorant Garamond',serif;font-size:2.8rem;color:var(--gold);font-weight:600;line-height:1}
+        .stat-l{color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:6px}
+        .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+        .rev-card{background:var(--dark);border:1px solid rgba(201,168,67,.15);padding:24px;border-radius:3px}
+        .stars{color:var(--gold);font-size:15px;letter-spacing:3px;margin-bottom:12px}
+        .rev-text{font-style:italic;color:var(--gray);font-size:14px;line-height:1.7;margin-bottom:14px}
+        .rev-author{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+        .rev-loc{color:var(--muted);font-size:11px;font-weight:300;margin-top:3px;font-style:italic}
+        .form-wrap{max-width:680px;margin:0 auto;padding:70px 40px}
+        .form-wrap h2{text-align:center;margin-bottom:8px}
+        .form-sub{text-align:center;color:var(--muted);font-size:13px;letter-spacing:1.5px;margin-bottom:36px}
+        .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+        .fg{margin-bottom:18px}
+        label{display:block;color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:7px}
+        input,textarea,select{width:100%;background:#0e0e0e;border:1px solid rgba(201,168,67,.22);color:var(--white);padding:13px 16px;font-family:'Lato',sans-serif;font-size:14px;font-weight:300;border-radius:2px;outline:none;transition:border-color .25s;-webkit-appearance:none}
+        input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+        input::placeholder,textarea::placeholder{color:var(--muted);font-size:13px}
+        textarea{height:130px;resize:vertical}
+        .btn-send{width:100%;background:var(--gold);color:#000;border:none;padding:15px;font-family:'Lato',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;border-radius:2px;cursor:pointer;margin-top:8px;transition:background .25s}
+        .btn-send:hover{background:var(--gold-light)}
+        footer{background:#060606;border-top:1px solid rgba(201,168,67,.1);padding:50px 60px 26px}
+        .foot-in{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.04)}
+        .foot-brand .logo-text{font-size:19px}
+        .foot-brand p{color:var(--muted);font-size:13px;margin-top:12px;max-width:240px;font-weight:300}
+        .foot-col h4{color:var(--gold);font-size:10px;letter-spacing:3px;text-transform:uppercase;font-weight:700;margin-bottom:16px;font-family:'Lato',sans-serif}
+        .foot-col a{display:block;color:var(--muted);text-decoration:none;font-size:13px;margin-bottom:9px;font-weight:300;transition:color .2s}
+        .foot-col a:hover{color:var(--gold)}
+        .foot-bot{max-width:1100px;margin:22px auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+        .foot-copy{color:var(--muted);font-size:11px;letter-spacing:1px}
+        .foot-leg a{color:var(--muted);text-decoration:none;font-size:11px;letter-spacing:.5px;margin-left:20px;transition:color .2s}
+        .foot-leg a:hover{color:var(--gold)}
+        .cities-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+        .city-link{display:block;border:1px solid rgba(201,168,67,.2);padding:18px 22px;text-decoration:none;color:var(--gray);font-size:14px;letter-spacing:1px;border-radius:3px;transition:all .25s;font-weight:300}
+        .city-link:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,67,.05)}
+        @media(max-width:900px){header{padding:16px 24px}nav{gap:14px}nav a{font-size:12px}.page-hero{padding:130px 24px 70px}.page-hero h1{font-size:2.2rem;letter-spacing:2px}.wrap,.wrap-sm{padding:50px 24px}.grid-2{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.rev-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.form-wrap{padding:50px 24px}footer{padding:40px 24px 22px}.foot-in{flex-direction:column}.foot-bot{flex-direction:column;text-align:center}.foot-leg a{margin-left:10px}.cities-grid{grid-template-columns:1fr}}
+        @media(max-width:600px){nav{display:none}.page-hero h1{font-size:1.8rem;letter-spacing:1.5px}}
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="https://urbanoasisconciergerie.fr/" class="logo">
+        <svg class="logo-icon" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 26L22 7L41 26" stroke="#C9A843" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 22.5V38H36V22.5" stroke="#C9A843" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M17 38V28H27V38" stroke="#C9A843" stroke-width="1.6" stroke-linejoin="round"/>
+            <rect x="13" y="16" width="6" height="6" stroke="#C9A843" stroke-width="1.2"/>
+            <rect x="25" y="16" width="6" height="6" stroke="#C9A843" stroke-width="1.2"/>
+        </svg>
+        <div class="logo-text">URBAN OASIS<small>— Conciergerie —</small></div>
+    </a>
+    <nav>
+        <a href="https://urbanoasisconciergerie.fr/">Accueil</a>
+        <a href="https://urbanoasisconciergerie.fr/#services">Services</a>
+        <a href="https://urbanoasisconciergerie.fr/#partenaires">Partenaires</a>
+        <a href="https://urbanoasisconciergerie.fr/#contact">Contact</a>
+        <a href="https://urbanoasisconciergerie.fr/#reserver">Réserver</a>
+        <a href="https://urbanoasisconciergerie.fr/#contact" class="btn-cta">CONTACTEZ-NOUS</a>
+    </nav>
+</header>
+
+<div class="page-hero">
+    <h1>Conciergerie Guadeloupe</h1>
+    <p class="hero-sub">Gestion Locative &amp; Location Courte Durée dans Tout l'Archipel</p>
+    <div class="gold-bar"></div>
+</div>
+
+<section>
+    <div class="wrap">
+        <h2>Votre Partenaire de Confiance en Guadeloupe</h2>
+        <p>Urban Oasis Conciergerie est votre expert de référence pour la <strong>gestion locative en Guadeloupe</strong>. Spécialisée dans la location courte durée et la conciergerie haut de gamme sur l'ensemble de l'archipel guadeloupéen, notre équipe de professionnels met tout en œuvre pour maximiser vos revenus locatifs tout en vous libérant des contraintes quotidiennes liées à la gestion de votre bien immobilier.</p>
+        <p>La Guadeloupe, avec ses plages paradisiaques, sa nature luxuriante, son eau turquoise et son riche patrimoine culturel, attire chaque année plus de 600 000 touristes et voyageurs venus du monde entier. Cette affluence crée une demande forte et constante pour des hébergements de qualité en location saisonnière. Que vous possédiez une villa avec vue sur la mer des Caraïbes, un appartement au cœur de Pointe-à-Pitre ou un bungalow créole à deux pas des plages de Sainte-Anne ou Saint-François, Urban Oasis Conciergerie prend en charge l'intégralité de la gestion de votre bien pour vous assurer un <strong>taux d'occupation optimal et une rentabilité maximale</strong>.</p>
+        <p>Notre expertise couvre l'ensemble de Grande-Terre et Basse-Terre, avec une présence renforcée dans les communes les plus touristiques et dynamiques : Le Gosier, Sainte-Anne, Saint-François, Baie-Mahault et Pointe-à-Pitre. Quel que soit l'emplacement de votre bien, nos équipes locales interviennent rapidement et efficacement pour garantir une expérience de qualité à chacun de vos locataires et voyageurs.</p>
+
+        <div class="highlight">
+            <p>Nos clients constatent en moyenne une hausse de <strong>30 à 45 % de leurs revenus locatifs</strong> dès la première année de collaboration avec Urban Oasis Conciergerie.</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-n">+40%</div>
+                <div class="stat-l">Hausse moyenne des revenus</div>
+            </div>
+            <div class="stat">
+                <div class="stat-n">7j/7</div>
+                <div class="stat-l">Disponibilité de nos équipes</div>
+            </div>
+            <div class="stat">
+                <div class="stat-n">5★</div>
+                <div class="stat-l">Note moyenne sur Airbnb</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-alt">
+    <div class="wrap">
+        <h2>Nos Services de Conciergerie en Guadeloupe</h2>
+        <p>Urban Oasis Conciergerie propose une offre de services complète et modulable, entièrement adaptée aux besoins spécifiques de chaque propriétaire bailleur en Guadeloupe :</p>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Gestion des Plateformes de Réservation</h3>
+                <p>Création et optimisation de vos annonces sur Airbnb, Booking.com, Abritel et toutes les grandes plateformes. Nous gérons les réservations, la messagerie avec les voyageurs, la coordination des arrivées et départs, et les avis clients pour améliorer votre visibilité en ligne.</p>
+            </div>
+            <div class="card">
+                <h3>Accueil Personnalisé des Voyageurs</h3>
+                <p>Nos concierges accueillent vos voyageurs 7 jours sur 7 avec professionnalisme et chaleur antillaise. Remise des clés, présentation du logement, conseils touristiques locaux et recommandations personnalisées : nous faisons en sorte que chaque arrivée soit une expérience inoubliable.</p>
+            </div>
+            <div class="card">
+                <h3>Ménage &amp; Entretien Professionnel</h3>
+                <p>Un nettoyage professionnel et rigoureux entre chaque rotation de voyageurs, avec mise en place du linge de maison de qualité hôtelière, fourniture des produits d'accueil et de petites attentions qui font toute la différence dans les avis de vos voyageurs et votre note globale.</p>
+            </div>
+            <div class="card">
+                <h3>Maintenance &amp; Coordination des Travaux</h3>
+                <p>Gestion rapide des incidents techniques, coordination de nos artisans locaux de confiance pour les réparations courantes, suivi des interventions et compte-rendu régulier. Votre bien reste toujours en parfait état, prêt à accueillir vos prochains voyageurs.</p>
+            </div>
+            <div class="card">
+                <h3>Optimisation Tarifaire Dynamique</h3>
+                <p>Grâce à une veille permanente du marché guadeloupéen et à des outils de tarification dynamique avancés, nous ajustons vos prix en temps réel selon la saisonnalité, les événements locaux et la demande pour maximiser vos revenus tout au long de l'année.</p>
+            </div>
+            <div class="card">
+                <h3>Conciergerie Privée Haut de Gamme</h3>
+                <p>Service de conciergerie premium pour vos voyageurs : réservations de restaurants, location de voitures ou de bateaux, excursions en mer, plongée sous-marine, transferts aéroport Pôle Caraïbes, activités nautiques… Nous sublimez l'expérience de vos hôtes pour obtenir les meilleures évaluations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="wrap">
+        <h2>Notre Zone de Couverture en Guadeloupe</h2>
+        <p>Urban Oasis Conciergerie intervient dans l'ensemble des communes de Guadeloupe, avec une expertise particulière dans les zones à fort potentiel locatif :</p>
+        <div class="cities-grid">
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-gosier/" class="city-link">Le Gosier</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-sainte-anne/" class="city-link">Sainte-Anne</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-saint-francois/" class="city-link">Saint-François</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-baie-mahault/" class="city-link">Baie-Mahault</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-pointe-a-pitre/" class="city-link">Pointe-à-Pitre</a>
+            <a href="https://urbanoasisconciergerie.fr/gestion-airbnb-guadeloupe/" class="city-link">Gestion Airbnb</a>
+        </div>
+    </div>
+</section>
+
+<section class="section-alt">
+    <div class="wrap">
+        <h2>Pourquoi Choisir Urban Oasis Conciergerie ?</h2>
+        <p>En faisant confiance à Urban Oasis Conciergerie, vous bénéficiez d'une expertise locale unique et d'un accompagnement sur mesure. Nos gestionnaires connaissent parfaitement le marché guadeloupéen, les spécificités de chaque commune et les attentes des voyageurs internationaux qui visitent l'archipel tout au long de l'année.</p>
+        <p>Nous nous engageons sur des résultats concrets : <strong>augmentation de votre taux d'occupation</strong>, amélioration de votre note moyenne sur les plateformes, et croissance significative de vos revenus locatifs. Notre approche combine technologie de pointe et relation humaine de proximité pour offrir le meilleur service possible à vous et à vos voyageurs.</p>
+        <p>Disponibles 7 jours sur 7, réactifs face à toute situation et rigoureux dans notre gestion, nos équipes traitent votre bien comme si c'était le leur. C'est cette philosophie exigeante qui fait d'Urban Oasis Conciergerie le partenaire incontournable des propriétaires bailleurs à travers toute la Guadeloupe.</p>
+        <ul>
+            <li><strong>Transparence totale</strong> — Rapports mensuels détaillés sur vos revenus et l'activité de votre bien</li>
+            <li><strong>Zéro souci</strong> — Nous gérons tout de A à Z, vous n'avez qu'à percevoir vos revenus</li>
+            <li><strong>Expertise locale</strong> — Une équipe guadeloupéenne qui connaît chaque recoin de l'archipel</li>
+            <li><strong>Réseau d'artisans</strong> — Des prestataires locaux fiables pour la maintenance de votre bien</li>
+            <li><strong>Contrats flexibles</strong> — Offres adaptées à chaque profil de propriétaire</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="wrap">
+        <h2>Avis de Nos Clients en Guadeloupe</h2>
+        <p>Découvrez ce que disent les propriétaires qui nous font confiance pour la gestion de leurs biens à travers toute la Guadeloupe.</p>
+        <div class="rev-grid">
+            <div class="rev-card">
+                <div class="stars">★★★★★</div>
+                <p class="rev-text">« J'ai confié mes deux villas en Guadeloupe à Urban Oasis il y a 18 mois. Le résultat est au-delà de mes espérances : taux d'occupation de 87 % et des voyageurs toujours ravis. Je recommande sans hésitation. »</p>
+                <div class="rev-author">Bernard M.</div>
+                <div class="rev-loc">Propriétaire de 2 villas, Guadeloupe</div>
+            </div>
+            <div class="rev-card">
+                <div class="stars">★★★★★</div>
+                <p class="rev-text">« Ma première année complète avec Urban Oasis et déjà +38 % de revenus par rapport à ma gestion en direct. L'équipe est professionnelle, réactive et vraiment à l'écoute. Un service irréprochable. »</p>
+                <div class="rev-author">Martine R.</div>
+                <div class="rev-loc">Propriétaire, Grande-Terre</div>
+            </div>
+            <div class="rev-card">
+                <div class="stars">★★★★★</div>
+                <p class="rev-text">« Le meilleur service de conciergerie en Guadeloupe. Je vis en métropole et Urban Oasis gère tout à ma place : réservations, ménage, accueil, maintenance. Je reçois un virement chaque mois sans aucun stress. »</p>
+                <div class="rev-author">David L.</div>
+                <div class="rev-loc">Propriétaire non-résident, Guadeloupe</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-alt">
+    <div class="form-wrap">
+        <h2>Contactez-Nous en Guadeloupe</h2>
+        <p class="form-sub">Demandez votre estimation gratuite de potentiel locatif — Réponse sous 24h</p>
+        <form action="https://urbanoasisconciergerie.fr/#contact" method="post">
+            <div class="form-row">
+                <div class="fg">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+                <div class="fg">
+                    <label for="email">Adresse e-mail</label>
+                    <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="fg">
+                    <label for="tel">Téléphone</label>
+                    <input type="tel" id="tel" name="tel" placeholder="+590 690 00 00 00">
+                </div>
+                <div class="fg">
+                    <label for="ville">Commune du bien</label>
+                    <input type="text" id="ville" name="ville" value="Guadeloupe" placeholder="Commune">
+                </div>
+            </div>
+            <div class="fg">
+                <label for="type">Type de bien</label>
+                <select id="type" name="type">
+                    <option value="">Sélectionnez le type de bien</option>
+                    <option>Villa</option>
+                    <option>Appartement</option>
+                    <option>Bungalow / Case créole</option>
+                    <option>Studio</option>
+                    <option>Autre</option>
+                </select>
+            </div>
+            <div class="fg">
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" placeholder="Décrivez votre bien et vos besoins en Guadeloupe…"></textarea>
+            </div>
+            <button type="submit" class="btn-send">Envoyer ma demande</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="foot-in">
+        <div class="foot-brand">
+            <div class="logo-text">URBAN OASIS<small>— Conciergerie —</small></div>
+            <p>Votre partenaire de confiance pour la gestion locative et la conciergerie en Guadeloupe.</p>
+        </div>
+        <div class="foot-col">
+            <h4>Nos Communes</h4>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-gosier/">Le Gosier</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-sainte-anne/">Sainte-Anne</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-saint-francois/">Saint-François</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-baie-mahault/">Baie-Mahault</a>
+            <a href="https://urbanoasisconciergerie.fr/conciergerie-pointe-a-pitre/">Pointe-à-Pitre</a>
+            <a href="https://urbanoasisconciergerie.fr/gestion-airbnb-guadeloupe/">Gestion Airbnb</a>
+        </div>
+        <div class="foot-col">
+            <h4>Contact</h4>
+            <a href="mailto:contact@urbanoasisconciergerie.fr">contact@urbanoasisconciergerie.fr</a>
+            <a href="https://urbanoasisconciergerie.fr/#contact">Nous contacter</a>
+            <a href="https://urbanoasisconciergerie.fr/politique-de-confidentialite/">Mentions légales</a>
+        </div>
+    </div>
+    <div class="foot-bot">
+        <span class="foot-copy">© 2025 Urban Oasis Conciergerie — Guadeloupe</span>
+        <div class="foot-leg">
+            <a href="https://urbanoasisconciergerie.fr/politique-de-confidentialite/">Politique de confidentialité</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
